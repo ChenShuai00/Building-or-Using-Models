@@ -1,0 +1,225 @@
+canonical_name,source_type,name_level,aliases
+National Natural Science Foundation of China,public_gov,organization,NSFC|National Nature Science Foundation of China|National Natural Science Fund of China|Natural Science Foundation of China|国家自然科学基金委员会|国家自然科学基金
+National Science Foundation (United States),public_gov,organization,NSF|NSFUSA|National Science Foundation|U.S. National Science Foundation|US National Science Foundation
+European Research Council,public_gov,organization,ERC|European Research Council
+European Commission,public_gov,organization,European Commission|EC H2020
+European Union,public_gov,organization,European Union|EU Horizon|EU H2020|EU
+UK Research and Innovation,public_gov,organization,UKRI|UK Research and Innovation|UK Research & Innovation
+Engineering and Physical Sciences Research Council,public_gov,organization,EPSRC|Engineering and Physical Sciences Research Council|Engineering & Physical Sciences Research Council
+Economic and Social Research Council,public_gov,organization,ESRC|Economic and Social Research Council
+Biotechnology and Biological Sciences Research Council,public_gov,organization,BBSRC|Biotechnology and Biological Sciences Research Council
+Medical Research Council (United Kingdom),public_gov,organization,Medical Research Council|MRC
+Natural Environment Research Council,public_gov,organization,NERC|Natural Environment Research Council
+Innovate UK,public_gov,organization,Innovate UK
+Natural Sciences and Engineering Research Council of Canada,public_gov,organization,NSERC|Natural Sciences and Engineering Research Council|Natural Science and Engineering Research Council|Natural Sciences and Engineering Research Council of Canada
+Social Sciences and Humanities Research Council of Canada,public_gov,organization,SSHRC|Social Sciences and Humanities Research Council
+Canadian Institutes of Health Research,public_gov,organization,CIHR|Canadian Institutes of Health Research
+National Research Council Canada,public_gov,organization,National Research Council Canada|National Research Council of Canada|NRC Canada
+Canada Foundation for Innovation,unresolved,organization,CFI|Canada Foundation for Innovation
+Australian Research Council,public_gov,organization,Australian Research Council|Australia Research Council|ARC
+Australian Government,public_gov,organization,Australian Government|Government of Australia
+National Research Foundation of Korea,public_gov,organization,National Research Foundation of Korea|Korea National Research Foundation
+National Research Foundation Singapore,public_gov,organization,National Research Foundation Singapore|National Research Foundation of Singapore|Singapore National Research Foundation
+National Research Foundation (South Africa),public_gov,organization,National Research Foundation of South Africa|South African National Research Foundation
+Institute of Information & Communications Technology Planning & Evaluation,public_gov,organization,IITP|Institute of Information & Communications Technology Planning & Evaluation|Institute of Information and Communications Technology Planning and Evaluation|Institute for Information & communications Technology Planning & evaluation
+Ministry of Science and ICT (South Korea),public_gov,organization,MSIT|Ministry of Science and ICT|Ministry of Science & ICT
+National Science and Technology Council (Taiwan),public_gov,organization,NSTC|National Science and Technology Council|National Science Council of Taiwan
+Ministry of Science and Technology (Taiwan),public_gov,organization,"Ministry of Science and Technology of Taiwan|Ministry of Science and Technology, Taiwan"
+"Agency for Science, Technology and Research",public_gov,organization,"A*STAR|Agency for Science, Technology and Research|Agency for Science Technology and Research"
+Research Grants Council (Hong Kong),public_gov,organization,RGC|Research Grants Council|Hong Kong Research Grant Council|Hong Kong Research Grants Council|Research Grant Council of Hong Kong
+University Grants Committee (Hong Kong),public_gov,organization,UGC|University Grants Committee|University Grant Committee
+Innovation and Technology Commission (Hong Kong),public_gov,organization,Innovation and Technology Commission|ITC Hong Kong
+Agence Nationale de la Recherche,public_gov,organization,ANR|Agence Nationale de la Recherche|French National Research Agency|National Research Agency
+Luxembourg National Research Fund,public_gov,organization,FNR|Luxembourg National Research Fund|National Research Fund Luxembourg|Fonds National de la Recherche
+Austrian Science Fund,public_gov,organization,FWF|Austrian Science Fund
+Swiss National Science Foundation,public_gov,organization,SNSF|Swiss National Science Foundation|Swiss National Science Fund
+Deutsche Forschungsgemeinschaft (German Research Foundation),unresolved,organization,DFG|Deutsche Forschungsgemeinschaft|German Research Foundation|Deutsche Forschungs gemeinschaft
+Federal Ministry of Education and Research (Germany),public_gov,organization,BMBF|German Federal Ministry of Education and Research|Federal Ministry of Education and Research
+Swedish Research Council,public_gov,organization,Swedish Research Council|Vetenskapsradet|Vetenskapsrådet
+Research Council of Finland,public_gov,organization,Academy of Finland|Research Council of Finland|Finnish Academy
+Research Council of Norway,public_gov,organization,Research Council of Norway|Norwegian Research Council
+Innovation Fund Denmark,public_gov,organization,Innovation Fund Denmark|Danish Innovation Fund
+Danish National Research Foundation,unresolved,organization,DNRF|Danish National Research Foundation
+Science Foundation Ireland,public_gov,organization,SFI|Science Foundation Ireland
+Netherlands Organisation for Scientific Research,public_gov,organization,NWO|Dutch Research Council|Netherlands Organisation for Scientific Research|Netherlands Organization for Scientific Research
+Scientific and Technological Research Council of Turkey,public_gov,organization,TUBITAK|TÜBİTAK|Scientific and Technological Research Council of Turkey
+Japan Society for the Promotion of Science,public_gov,organization,JSPS|Japan Society for the Promotion of Science
+Japan Science and Technology Agency,public_gov,organization,JST|Japan Science and Technology Agency
+New Energy and Industrial Technology Development Organization,public_gov,organization,NEDO|New Energy and Industrial Technology Development Organization
+"Ministry of Education, Culture, Sports, Science and Technology (Japan)",public_gov,organization,"MEXT|Ministry of Education, Culture, Sports, Science and Technology"
+Defence Science and Technology Agency (Singapore),public_gov,organization,DSTA|Defence Science and Technology Agency
+Defense Advanced Research Projects Agency,public_gov,organization,DARPA|Defense Advanced Research Projects Agency|Defence Advanced Research Projects Agency
+Intelligence Advanced Research Projects Activity,public_gov,organization,IARPA|Intelligence Advanced Research Projects Activity
+Office of Naval Research,public_gov,organization,ONR|Office of Naval Research|U.S. Office of Naval Research
+Army Research Office,public_gov,organization,ARO|Army Research Office|U.S. Army Research Office
+Army Research Laboratory,public_gov,organization,ARL|Army Research Laboratory|Army Research Lab|U.S. Army Research Laboratory
+Air Force Office of Scientific Research,public_gov,organization,AFOSR|Air Force Office of Scientific Research
+Air Force Research Laboratory,public_gov,organization,AFRL|Air Force Research Laboratory|Air Force Research Lab
+Department of Defense (United States),public_gov,organization,DoD|Department of Defense|U.S. Department of Defense|United States Department of Defense
+Department of Energy (United States),public_gov,organization,DOE|Department of Energy|U.S. Department of Energy|US Department of Energy
+National Institutes of Health,public_gov,organization,NIH|National Institutes of Health|National Institute of Health|National Institutions of Health
+National Aeronautics and Space Administration,public_gov,organization,NASA|National Aeronautics and Space Administration
+National Institute of Standards and Technology,public_gov,organization,NIST|National Institute of Standards and Technology
+Office of the Director of National Intelligence,public_gov,organization,ODNI|Office of the Director of National Intelligence
+Department of Homeland Security (United States),public_gov,organization,DHS|Department of Homeland Security
+United States Department of Agriculture,public_gov,organization,USDA|United States Department of Agriculture|U.S. Department of Agriculture
+National Key Research and Development Program of China,public_gov,program,National Key R&D Program of China|National Key Research and Development Program of China|National Key Research & Development Program of China|National Key Research and Development Programme of China|National Key R & D Program of China|National Key Research and Development Project of China|National Key R&D Project of China|Natural Key Research and Development Project of China|National Key R&D Program|National Key Research and Development Program|National Key Research & Development Program
+Fundamental Research Funds for the Central Universities (China),public_gov,program,Fundamental Research Funds for the Central Universities|Fundamental Research Fund for the Central Universities|Fundamental Research Funds for the China Central Universities
+China Postdoctoral Science Foundation,public_gov,program,China Postdoctoral Science Foundation|Chinese Postdoctoral Science Foundation
+National Social Science Fund of China,public_gov,program,National Social Science Fund of China|National Social Science Foundation of China|National Social Science Foundation
+Shanghai Municipal Science and Technology Major Project,public_gov,program,Shanghai Municipal Science and Technology Major Project|Shanghai Science and Technology Major Project
+Shanghai Pujiang Program,public_gov,program,Shanghai Pujiang Program|Shanghai Pujiang Programme
+STI 2030 Major Projects (China),public_gov,program,STI 2030-Major Projects|STI2030-Major Projects|STI 2030 Major Projects|STI 2030—Major Projects
+National Science and Technology Major Project (China),public_gov,program,National Science and Technology Major Project of China|National Science and Technology Major Projects
+Hong Kong Innovation and Technology Fund,public_gov,program,Innovation and Technology Fund|Hong Kong Innovation and Technology Fund
+Google,industry,organization,Google|Google Research|Google Cloud|Google LLC
+Google DeepMind,industry,organization,Google DeepMind|DeepMind
+Amazon,industry,organization,Amazon|Amazon Web Services|AWS|Amazon Research|Amazon Science
+Microsoft,industry,organization,Microsoft|Microsoft Research|Microsoft Azure|Azure
+Meta Platforms (Facebook),industry,organization,Meta|Facebook|Meta Platforms|Meta Platforms Inc|Meta FAIR|Facebook AI Research|Meta AI|Meta Reality Labs
+NVIDIA,industry,organization,NVIDIA|Nvidia Corporation
+Huawei,industry,organization,Huawei|Huawei Technologies|Huawei R&D UK|Huawei Noah's Ark Lab
+Alibaba Group,industry,organization,Alibaba|Alibaba Group|Alibaba Cloud|Aliyun|Alibaba DAMO Academy
+Tencent,industry,organization,Tencent|Tencent AI Lab|Tencent Rhino-Bird
+Baidu,industry,organization,Baidu|Baidu Research
+ByteDance,industry,organization,ByteDance|Bytedance|Byte Dance
+Samsung Electronics,industry,organization,Samsung|Samsung Electronics|Samsung Research
+Intel,industry,organization,Intel|Intel Corporation|Intel Labs
+IBM,industry,organization,IBM|IBM Research|International Business Machines
+Apple,industry,organization,Apple|Apple Inc
+Qualcomm,industry,organization,Qualcomm|Qualcomm Technologies
+Salesforce,industry,organization,Salesforce|Salesforce AI|Salesforce Research
+Adobe,industry,organization,Adobe|Adobe Research
+OpenAI,industry,organization,OpenAI
+Anthropic,industry,organization,Anthropic
+Toyota Research Institute,industry,organization,Toyota Research Institute|TRI
+Bosch,industry,organization,Bosch|Robert Bosch
+Sony,industry,organization,Sony|Sony Research
+NAVER,industry,organization,NAVER|Naver Corporation|NAVER Cloud
+Kakao,industry,organization,Kakao|Kakao Brain
+Hewlett Packard Enterprise,industry,organization,Hewlett Packard Enterprise|Hewlett Packard Labs|Hewlett-Packard|HPE
+Cisco,industry,organization,Cisco|Cisco Systems|Cisco Research
+Ericsson,industry,organization,Ericsson
+SAP,industry,organization,SAP|SAP SE
+Siemens,industry,organization,Siemens
+Hitachi,industry,organization,Hitachi
+Fujitsu,industry,organization,Fujitsu
+JD.com,industry,organization,JD.com|JD AI Research|JD Research|Jingdong
+Kuaishou,industry,organization,Kuaishou|KuaiShou
+Meituan,industry,organization,Meituan
+Ant Group,industry,organization,Ant Group|Ant Financial
+Accenture,industry,organization,Accenture
+JPMorgan Chase,industry,organization,JPMorgan|JP Morgan|J.P. Morgan|JPMorgan Chase
+Capital One,industry,organization,Capital One
+Two Sigma,industry,organization,Two Sigma
+Citadel,industry,organization,Citadel
+DeepSeek,industry,organization,DeepSeek
+Mistral AI,industry,organization,Mistral AI
+Allen Institute for AI,university_internal,organization,Allen Institute for AI|Allen Institute for Artificial Intelligence|AI2
+Chinese Academy of Sciences,university_internal,organization,Chinese Academy of Sciences|CAS
+Inria,university_internal,organization,INRIA|Inria|Institut National de Recherche en Informatique et en Automatique
+Centre National de la Recherche Scientifique,university_internal,organization,CNRS|Centre National de la Recherche Scientifique|French National Centre for Scientific Research
+Commissariat à l'énergie atomique et aux énergies alternatives,university_internal,organization,CEA|French Alternative Energies and Atomic Energy Commission
+Max Planck Society,university_internal,organization,Max Planck Society|Max-Planck Society|Max Planck Institute|Max-Planck Institute
+The Alan Turing Institute,university_internal,organization,Alan Turing Institute|The Alan Turing Institute
+Mila - Quebec Artificial Intelligence Institute,university_internal,organization,Mila|Quebec Artificial Intelligence Institute|Montreal Institute for Learning Algorithms
+Vector Institute,university_internal,organization,Vector Institute|Vector Institute for Artificial Intelligence
+IVADO,university_internal,organization,IVADO|Institute for Data Valorization
+Beijing Academy of Artificial Intelligence,university_internal,organization,BAAI|Beijing Academy of Artificial Intelligence
+Shanghai Artificial Intelligence Laboratory,university_internal,organization,Shanghai Artificial Intelligence Laboratory|Shanghai AI Laboratory|Shanghai AI Lab
+Digital Research Alliance of Canada,university_internal,organization,Digital Research Alliance of Canada|Compute Canada
+IDRIS,university_internal,organization,IDRIS|Institut du Développement et des Ressources en Informatique Scientifique
+GENCI,university_internal,organization,GENCI|Grand Equipement National de Calcul Intensif
+Texas Advanced Computing Center,university_internal,organization,TACC|Texas Advanced Computing Center
+Pittsburgh Supercomputing Center,university_internal,organization,Pittsburgh Supercomputing Center|PSC
+Jülich Supercomputing Centre,university_internal,organization,Jülich Supercomputing Centre|Juelich Supercomputing Centre|Jülich Supercomputing Center|JSC
+National Supercomputing Centre Singapore,university_internal,organization,"National Supercomputing Centre Singapore|National Supercomputing Centre, Singapore|NSCC"
+Alfred P. Sloan Foundation,nonprofit_foundation,organization,Alfred P. Sloan Foundation|Alfred P Sloan Foundation|Sloan Foundation
+Simons Foundation,nonprofit_foundation,organization,Simons Foundation
+Gordon and Betty Moore Foundation,nonprofit_foundation,organization,Gordon and Betty Moore Foundation|Gordon & Betty Moore Foundation|Moore Foundation
+John Templeton Foundation,nonprofit_foundation,organization,John Templeton Foundation|Templeton Foundation
+Wellcome Trust,nonprofit_foundation,organization,Wellcome Trust|Wellcome
+Bill & Melinda Gates Foundation,nonprofit_foundation,organization,Bill & Melinda Gates Foundation|Bill and Melinda Gates Foundation|Gates Foundation
+Knut and Alice Wallenberg Foundation,nonprofit_foundation,organization,Knut and Alice Wallenberg Foundation|Knut & Alice Wallenberg Foundation
+Novo Nordisk Foundation,nonprofit_foundation,organization,Novo Nordisk Foundation
+Villum Foundation,nonprofit_foundation,organization,Villum Foundation|VILLUM FONDEN
+Carlsberg Foundation,nonprofit_foundation,organization,Carlsberg Foundation
+Croucher Foundation,nonprofit_foundation,organization,Croucher Foundation
+K. C. Wong Education Foundation,nonprofit_foundation,organization,K. C. Wong Education Foundation|K.C. Wong Education Foundation|KC Wong Education Foundation
+Li Ka Shing Foundation,nonprofit_foundation,organization,Li Ka Shing Foundation|Li Ka-Shing Foundation
+Schmidt Futures,unresolved,organization,Schmidt Futures
+Schmidt Sciences,unresolved,organization,Schmidt Sciences
+Chan Zuckerberg Initiative,unresolved,organization,Chan Zuckerberg Initiative|CZI
+CIFAR,nonprofit_foundation,organization,CIFAR|Canadian Institute for Advanced Research|Canada CIFAR
+China Scholarship Council,public_gov,organization,China Scholarship Council|CSC
+National Basic Research Program of China,public_gov,program,National Basic Research Program of China|National Basic Research Programme of China|973 Program
+National Science and Technology Major Project (China),public_gov,program,National Science and Technology Major Project|National Major Project
+Beijing Municipal Natural Science Foundation,public_gov,program,Beijing Natural Science Foundation|Beijing Municipal Natural Science Foundation
+Shenzhen Science and Technology Program,public_gov,program,Shenzhen Science and Technology Program|Science and Technology Program of Shenzhen
+Guangdong Basic and Applied Basic Research Foundation,public_gov,program,Guangdong Basic and Applied Basic Research Foundation|Guangdong Basic and Applied Basic Research Fund
+Science and Technology Commission of Shanghai Municipality,public_gov,organization,Science and Technology Commission of Shanghai Municipality|Shanghai Science and Technology Committee|Shanghai Science and Technology Commission|STCSM
+Ministry of Education (Singapore),public_gov,organization,Singapore Ministry of Education|Ministry of Education Singapore|Singapore MOE|MOE Singapore
+Ministry of Education (country unspecified),public_gov,organization,Ministry of Education|MOE|MoE
+National Research Foundation (country unspecified),unresolved,organization,National Research Foundation|NRF
+Israel Science Foundation,unresolved,organization,Israel Science Foundation|Israeli Science Foundation|ISF
+Fonds de la Recherche Scientifique (Belgium),unresolved,organization,F.R.S.-FNRS|F.R.S. - FNRS|FRS-FNRS|FNRS
+Commonwealth Scientific and Industrial Research Organisation,university_internal,organization,CSIRO|CSIRO Data61|Commonwealth Scientific and Industrial Research Organisation
+National Research Council of Science and Technology (South Korea),public_gov,organization,National Research Council of Science and Technology|National Research Council of Science & Technology
+Science and Engineering Research Board (India),public_gov,organization,SERB|Science and Engineering Research Board
+Department of Science and Technology (India),public_gov,organization,Department of Science and Technology India|DST India
+AeroVironment,industry,organization,AeroVironment
+Luminous Computing,industry,organization,Luminous Computing
+SenseTime,industry,organization,SenseTime|Sense-Time|Sensetime
+Advata,industry,organization,Advata
+AltaML,industry,organization,AltaML
+Criteo,industry,organization,Criteo
+Armasuisse,public_gov,organization,Armasuisse|armasuisse
+Vienna Science and Technology Fund,unresolved,organization,WWTF|Vienna Science and Technology Fund
+University of Hong Kong,university_internal,organization,University of Hong Kong|The University of Hong Kong|HKU
+Chinese University of Hong Kong,university_internal,organization,Chinese University of Hong Kong|The Chinese University of Hong Kong|CUHK
+Hong Kong University of Science and Technology,university_internal,organization,Hong Kong University of Science and Technology|HKUST
+Hong Kong Polytechnic University,university_internal,organization,Hong Kong Polytechnic University|The Hong Kong Polytechnic University|PolyU
+City University of Hong Kong,university_internal,organization,City University of Hong Kong|CityU
+University of Macau,university_internal,organization,University of Macau|Macau University
+Nanyang Technological University,university_internal,organization,Nanyang Technological University|NTU Singapore
+National University of Singapore,university_internal,organization,National University of Singapore|NUS
+Singapore Management University,university_internal,organization,Singapore Management University|SMU Singapore
+Tsinghua University,university_internal,organization,Tsinghua University|Tsinghua
+Peking University,university_internal,organization,Peking University|PKU
+Renmin University of China,university_internal,organization,Renmin University of China|Renmin University|RUC
+Zhejiang University,university_internal,organization,Zhejiang University|ZJU
+Shanghai Jiao Tong University,university_internal,organization,Shanghai Jiao Tong University|Shanghai Jiaotong University|SJTU
+Xi'an Jiaotong University,university_internal,organization,Xi'an Jiaotong University|Xi’an Jiaotong University|Xian Jiaotong University|XJTU
+Beijing University of Posts and Telecommunications,university_internal,organization,Beijing University of Posts and Telecommunications|BUPT
+University of Electronic Science and Technology of China,university_internal,organization,University of Electronic Science and Technology of China|UESTC
+Huazhong University of Science and Technology,university_internal,organization,Huazhong University of Science and Technology|HUST
+Harbin Institute of Technology,university_internal,organization,Harbin Institute of Technology|HIT Shenzhen
+Edith Cowan University,university_internal,organization,Edith Cowan University|ECU
+Seoul National University,university_internal,organization,Seoul National University|SNU
+Korea Advanced Institute of Science and Technology,university_internal,organization,Korea Advanced Institute of Science and Technology|KAIST
+Pohang University of Science and Technology,university_internal,organization,Pohang University of Science and Technology|POSTECH
+University of Oxford,university_internal,organization,University of Oxford|Oxford University
+University of Cambridge,university_internal,organization,University of Cambridge|Cambridge University
+Stanford University,university_internal,organization,Stanford University|Stanford
+Carnegie Mellon University,university_internal,organization,Carnegie Mellon University|CMU
+Massachusetts Institute of Technology,university_internal,organization,Massachusetts Institute of Technology|MIT
+"University of California, Berkeley",university_internal,organization,"University of California, Berkeley|University of California Berkeley|UC Berkeley"
+"University of California, Los Angeles",university_internal,organization,"University of California, Los Angeles|University of California Los Angeles|UCLA"
+University of Southern California,university_internal,organization,University of Southern California|USC
+Georgia Institute of Technology,university_internal,organization,Georgia Institute of Technology|Georgia Tech
+Dartmouth College,university_internal,organization,Dartmouth College|Dartmouth
+Virginia Tech,university_internal,organization,Virginia Tech|Virginia Polytechnic Institute and State University
+University of Southern Denmark,university_internal,organization,University of Southern Denmark|SDU eScience Center
+University of Edinburgh,university_internal,organization,University of Edinburgh|Edinburgh University
+ETH Zurich,university_internal,organization,ETH Zurich|ETH Zürich
+École Polytechnique Fédérale de Lausanne,university_internal,organization,EPFL|École Polytechnique Fédérale de Lausanne
+Automotive Research Center,university_internal,organization,Automotive Research Center
+Runway,industry,organization,Runway|Runway AI
+Kling AI,industry,organization,Kling AI
+Together AI,industry,organization,together.ai|Together AI|Together.ai
+Roblox,industry,organization,Roblox
+BitDeer,industry,organization,BitDeer|BitDeer AI Research
+Future of Life Institute,unresolved,organization,Future of Life Institute
+Open Philanthropy,unresolved,organization,Open Philanthropy
+ELISE,unresolved,program,ELISE
+ELLIS,unresolved,organization,ELLIS

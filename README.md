@@ -1,6 +1,6 @@
 # Building or Using Models? Research Funding, Compute Provisioning, and Scientific Impact in AI
 
-Replication materials for the *Research Policy* manuscript. The empirical analysis starts with 107,937 papers from 14 AI conferences in 2020–2025. All model inputs and the December 2026 citation snapshot are frozen. The estimated associations and Gelbach decompositions have a descriptive, conditional interpretation.
+The empirical analysis starts with 107,937 papers from 14 AI conferences in 2020–2025. All model inputs and the December 2026 citation snapshot are frozen. The estimated associations and Gelbach decompositions have a descriptive, conditional interpretation.
 
 ## Quick start
 

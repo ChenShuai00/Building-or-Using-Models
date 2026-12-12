@@ -1,0 +1,21 @@
+funding_source,mode,count,denominator,percent
+Public,Local hardware,35667,42761,83.41011669511938
+Public,Hosted APIs,12224,42761,28.586796379878862
+Public,Shared HPC,5508,42761,12.880896143682328
+Public,Commercial cloud,1565,42761,3.6598769907158393
+University internal,Local hardware,11269,14291,78.85382408508852
+University internal,Hosted APIs,4046,14291,28.311524735847737
+University internal,Shared HPC,3129,14291,21.894898887411657
+University internal,Commercial cloud,651,14291,4.55531453362256
+Industry,Local hardware,6885,8903,77.33348309558576
+Industry,Hosted APIs,2912,8903,32.70807592946198
+Industry,Shared HPC,1293,8903,14.52319442884421
+Industry,Commercial cloud,1226,8903,13.77063911041222
+Nonprofit & other,Local hardware,2266,2923,77.52309271296613
+Nonprofit & other,Hosted APIs,906,2923,30.995552514539856
+Nonprofit & other,Shared HPC,601,2923,20.561067396510435
+Nonprofit & other,Commercial cloud,248,2923,8.484433800889498
+Unfunded,Local hardware,2695,3465,77.77777777777777
+Unfunded,Hosted APIs,1309,3465,37.77777777777778
+Unfunded,Shared HPC,178,3465,5.137085137085137
+Unfunded,Commercial cloud,263,3465,7.590187590187591

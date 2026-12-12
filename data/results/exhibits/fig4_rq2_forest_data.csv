@@ -1,0 +1,43 @@
+sample,n,configuration,activity,estimate_pp,ci_low_pp,ci_high_pp
+Full academic sample,60049,Hosted model APIs only,Foundation model topic,30.27204106010651,26.607382,33.936699999999995
+Full academic sample,60049,Local physical hardware + hosted APIs,Foundation model topic,27.962168133288113,24.573457,31.350877999999998
+Full academic sample,60049,Commercial cloud (no API),Foundation model topic,4.78432785464332,2.9701060000000004,6.598550100000001
+Full academic sample,60049,Commercial cloud + hosted APIs,Foundation model topic,28.79083079587572,24.972944,32.608717999999996
+Full academic sample,60049,Shared HPC (no API),Foundation model topic,-0.11939367020209,-1.752915,1.5141277
+Full academic sample,60049,Shared HPC + hosted APIs,Foundation model topic,30.31959096040679,27.306058999999998,33.333123
+Full academic sample,60049,Hosted model APIs only,Training & fine-tuning,-30.893660455764,-34.439555,-27.347767
+Full academic sample,60049,Local physical hardware + hosted APIs,Training & fine-tuning,-7.42743683843875,-8.8074252,-6.0474485
+Full academic sample,60049,Commercial cloud (no API),Training & fine-tuning,0.11366323649360001,-2.0715825,2.2989091
+Full academic sample,60049,Commercial cloud + hosted APIs,Training & fine-tuning,-9.97329190921505,-13.823381000000001,-6.123203
+Full academic sample,60049,Shared HPC (no API),Training & fine-tuning,1.76590383489829,0.13963193999999998,3.3921756
+Full academic sample,60049,Shared HPC + hosted APIs,Training & fine-tuning,-10.00241717161127,-13.46368,-6.5411545
+Full academic sample,60049,Hosted model APIs only,Prompting & agentic inference,38.64400727847074,35.723296,41.564718
+Full academic sample,60049,Local physical hardware + hosted APIs,Prompting & agentic inference,25.63658905755953,23.58387,27.689308
+Full academic sample,60049,Commercial cloud (no API),Prompting & agentic inference,0.28480378202111,-1.0405174,1.610125
+Full academic sample,60049,Commercial cloud + hosted APIs,Prompting & agentic inference,26.7118842784474,23.435907,29.987862999999997
+Full academic sample,60049,Shared HPC (no API),Prompting & agentic inference,-0.9276629247666901,-1.65831,-0.19701577
+Full academic sample,60049,Shared HPC + hosted APIs,Prompting & agentic inference,27.317159404123544,23.883538,30.750781
+Full academic sample,60049,Hosted model APIs only,Benchmarking & evaluation,27.58516679784167,25.672963,29.49737
+Full academic sample,60049,Local physical hardware + hosted APIs,Benchmarking & evaluation,16.66936238547973,14.887006999999999,18.451717000000002
+Full academic sample,60049,Commercial cloud (no API),Benchmarking & evaluation,2.47630339219599,0.5394710199999999,4.413135700000001
+Full academic sample,60049,Commercial cloud + hosted APIs,Benchmarking & evaluation,20.25713807357913,15.777247,24.737029999999997
+Full academic sample,60049,Shared HPC (no API),Benchmarking & evaluation,2.9736503728486,1.8014332000000002,4.1458674
+Full academic sample,60049,Shared HPC + hosted APIs,Benchmarking & evaluation,23.61711504634117,21.145569000000002,26.088661000000002
+Within foundation model topic,25952,Hosted model APIs only,Training & fine-tuning,-31.23155400742303,-34.927139000000004,-27.535968999999998
+Within foundation model topic,25952,Local physical hardware + hosted APIs,Training & fine-tuning,-5.82596729093548,-7.249826199999999,-4.4021089
+Within foundation model topic,25952,Commercial cloud (no API),Training & fine-tuning,3.1317194301819,-0.43064891,6.694088099999999
+Within foundation model topic,25952,Commercial cloud + hosted APIs,Training & fine-tuning,-9.44079412519002,-13.422756999999999,-5.458831
+Within foundation model topic,25952,Shared HPC (no API),Training & fine-tuning,-0.3980298479137,-3.6926661,2.8966064
+Within foundation model topic,25952,Shared HPC + hosted APIs,Training & fine-tuning,-9.95610021517916,-14.123653,-5.788546800000001
+Within foundation model topic,25952,Hosted model APIs only,Prompting & agentic inference,38.35365209799037,35.771778,40.935528
+Within foundation model topic,25952,Local physical hardware + hosted APIs,Prompting & agentic inference,25.53932607847725,23.629992,27.448660000000004
+Within foundation model topic,25952,Commercial cloud (no API),Prompting & agentic inference,0.10684434043373,-3.7237584999999997,3.9374474
+Within foundation model topic,25952,Commercial cloud + hosted APIs,Prompting & agentic inference,27.072970901496568,23.782144,30.363797999999996
+Within foundation model topic,25952,Shared HPC (no API),Prompting & agentic inference,-2.53203478865083,-5.0075538,-0.05651578
+Within foundation model topic,25952,Shared HPC + hosted APIs,Prompting & agentic inference,25.21391177868071,21.397295999999997,29.030528999999998
+Within foundation model topic,25952,Hosted model APIs only,Benchmarking & evaluation,27.66490451702917,25.299981,30.029826999999997
+Within foundation model topic,25952,Local physical hardware + hosted APIs,Benchmarking & evaluation,16.12290339184619,14.150086,18.09572
+Within foundation model topic,25952,Commercial cloud (no API),Benchmarking & evaluation,0.71868516100008,-3.7483979,5.1857684
+Within foundation model topic,25952,Commercial cloud + hosted APIs,Benchmarking & evaluation,20.02513840818301,15.727647000000001,24.32263
+Within foundation model topic,25952,Shared HPC (no API),Benchmarking & evaluation,2.90999711162559,0.70553087,5.114463300000001
+Within foundation model topic,25952,Shared HPC + hosted APIs,Benchmarking & evaluation,21.641763042718708,19.104387,24.17914

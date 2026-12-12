@@ -1,0 +1,6 @@
+spec,outcome,term,n,clusters_venue_year,clusters_institution,estimate_pp,ci_low_pp,ci_high_pp
+s2_funded_delivery,l3_shared_hpc,modality_both,44570,73,1204,50.9748379309060100,45.56940800,56.38026600
+s2_funded_delivery,l2_cloud,modality_both,44570,73,1204,16.9867184651792900,12.41336800,21.5600700
+s2_funded_delivery,l3_shared_hpc,modality_inkind,44570,73,1204,44.0683563559279300,38.30903200,49.82768300
+s2_funded_delivery,l2_cloud,modality_inkind,44570,73,1204,22.3384370255540700,16.56338100,28.11349300
+s2_full_body_monetary_total,l3_shared_hpc,public_gov,40368,73,1125,-0.4248823182988300,-1.773397400,0.9236328300

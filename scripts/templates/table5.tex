@@ -1,0 +1,70 @@
+\begin{table}[!t]
+\centering
+\caption{Descriptive statistics of core variables across primary analytical samples}
+\label{tab:core-descriptive-statistics}
+\begin{minipage}{\linewidth}
+\centering
+\fontsize{8.0}{9.4}\selectfont
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{0.96}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+ & & & & \multicolumn{3}{c}{Academic} & \multicolumn{3}{c}{Publicly funded}\\
+ & \multicolumn{3}{c}{Academic with} & \multicolumn{3}{c}{identifiable} & \multicolumn{3}{c}{identifiable}\\
+ & \multicolumn{3}{c}{acknowledgments} & \multicolumn{3}{c}{provisioning} & \multicolumn{3}{c}{provisioning}\\
+ & \multicolumn{3}{c}{$N=84{,}220$} & \multicolumn{3}{c}{$N=63{,}492$} & \multicolumn{3}{c}{$N=42{,}761$}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(l){8-10}
+Variable & $n$ & Mean/\% & SD & $n$ & Mean/\% & SD & $n$ & Mean/\% & SD\\
+\midrule
+\multicolumn{10}{@{}l}{\bfseries Funding sources}\\
+Public funding & <<ROW0>>\\
+Industry funding & <<ROW1>>\\
+University/institute internal funding & <<ROW2>>\\
+Nonprofit and other funding & <<ROW3>>\\
+\addlinespace[1.6pt]
+\multicolumn{10}{@{}l}{\bfseries Support modalities}\\
+Unidentified support modality & <<ROW4>>\\
+Monetary funding only & <<ROW5>>\\
+In-kind compute support only & <<ROW6>>\\
+Combined monetary and in-kind support & <<ROW7>>\\
+\addlinespace[1.6pt]
+\multicolumn{10}{@{}l}{\bfseries Disclosed provisioning modes (not mutually exclusive)}\\
+Local physical hardware & <<ROW8>>\\
+Commercial cloud & <<ROW9>>\\
+Shared HPC & <<ROW10>>\\
+Hosted model APIs & <<ROW11>>\\
+\addlinespace[1.6pt]
+\multicolumn{10}{@{}l}{\bfseries Provisioning configurations (mutually exclusive)}\\
+Local physical hardware only & <<ROW12>>\\
+Hosted model APIs only & <<ROW13>>\\
+Local physical hardware + hosted APIs & <<ROW14>>\\
+Commercial cloud (no API) & <<ROW15>>\\
+Commercial cloud + hosted APIs & <<ROW16>>\\
+Shared HPC (no API) & <<ROW17>>\\
+Shared HPC + hosted APIs & <<ROW18>>\\
+Both commercial cloud and shared HPC & <<ROW19>>\\
+\addlinespace[1.6pt]
+\multicolumn{10}{@{}l}{\bfseries Research activities}\\
+Foundation model topic & <<ROW20>>\\
+Training and fine-tuning & <<ROW21>>\\
+Prompting and agentic inference & <<ROW22>>\\
+Benchmarking and evaluation & <<ROW23>>\\
+\addlinespace[1.6pt]
+\multicolumn{10}{@{}l}{\bfseries Citation impact}\\
+Cumulative citations, $\ln(1+\text{cites})$ & <<ROW24>>\\
+Top 10\% cited & <<ROW25>>\\
+\addlinespace[1.6pt]
+\multicolumn{10}{@{}l}{\bfseries Control variables at the paper level}\\
+Team size, $\ln(\text{authors})$ & <<ROW26>>\\
+Collaboration size, $\ln(1+\text{orgs.})$ & <<ROW27>>\\
+Industry coauthorship & <<ROW28>>\\
+Funding entries, $\ln(1+N)$ (funded) & <<ROW29>>\\
+\bottomrule
+\end{tabular}%
+}
+\par\vspace{3pt}
+\raggedright\fontsize{7.5}{9.0}\selectfont
+\textbf{Notes.}\quad Header $N$ denotes candidate papers; row $n$ denotes valid observations. The intersection of the first two samples contains 52,646 papers, and the third sample comprises publicly funded papers within this intersection. Binary means and SDs are in percentage points; continuous variables are on the stated log scale. Overlapping funding sources are computed on papers with valid funding classification; mutually exclusive configurations use identifiable-provisioning papers as the denominator (cloud or shared HPC configurations may also include local hardware). Top 10\% cited status is benchmarked against the external OpenAlex topic--year cohort.\par
+\end{minipage}
+\end{table}

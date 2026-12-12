@@ -1,0 +1,11 @@
+pattern_id,pattern,suppresses_labels,case_sensitive,confidence
+NEG_0001,\bcomputational complexity\b,L1_INTERNAL|L2_CLOUD|L3_PUBLIC_HPC|L6_AMBIGUOUS_COMPUTE,false,high
+NEG_0002,\bcompute the\b,L1_INTERNAL|L2_CLOUD|L3_PUBLIC_HPC|L6_AMBIGUOUS_COMPUTE,false,medium
+NEG_0003,\bcomputed as\b,L1_INTERNAL|L2_CLOUD|L3_PUBLIC_HPC|L6_AMBIGUOUS_COMPUTE,false,medium
+NEG_0004,\bFLOPs?\b,L1_INTERNAL|L2_CLOUD|L3_PUBLIC_HPC|L6_AMBIGUOUS_COMPUTE,true,low
+NEG_0005,\bGPU memory\b,L6_AMBIGUOUS_COMPUTE,false,low
+NEG_0006,\bhardware-aware\b,L6_AMBIGUOUS_COMPUTE,false,medium
+NEG_0007,\bhardware-friendly\b,L6_AMBIGUOUS_COMPUTE,false,medium
+NEG_0008,\bAPI\b.*\bdefinition\b,L4_EXTERNAL_API,false,medium
+NEG_0009,\bwe compare with\b,L5_OPEN_MODEL,false,low
+NEG_0010,\bpretrained from scratch\b,L5_OPEN_MODEL,false,medium

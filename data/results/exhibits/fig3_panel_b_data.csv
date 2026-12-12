@@ -1,0 +1,7 @@
+spec,outcome,term,n,clusters_venue_year,clusters_institution,estimate_pp,ci_low_pp,ci_high_pp
+s2_2x2_matched_total,l2_cloud,cell_industry_fund,47828,73,1292,9.5388081209357600,7.250749300,11.82686700
+s2_2x2_matched_total,l2_cloud,cell_industry_both,47828,73,1292,8.4115021940322600,5.833621300,10.98938400
+s2_2x2_matched_total,l2_cloud,cell_industry_coauth,47828,73,1292,1.0693134892827400,0.4801588100,1.658468100
+s2_2x2_conditional,l2_cloud,cell_industry_fund,47828,73,1292,7.0796788114757200,5.537980400,8.621376800
+s2_2x2_conditional,l2_cloud,cell_industry_both,47828,73,1292,6.9865822529237100,4.96416500,9.008999200
+s2_2x2_conditional,l2_cloud,cell_industry_coauth,47828,73,1292,1.191997968642400,0.6018970200,1.78209900

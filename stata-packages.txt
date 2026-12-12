@@ -1,0 +1,6 @@
+Stata/MP 19.0
+ftools 2.49.1     https://github.com/sergiocorreia/ftools/releases/tag/2.49.1
+reghdfe 6.12.5    https://github.com/sergiocorreia/reghdfe/releases/tag/6.12.5
+
+Use the src directories of both tagged releases. See README.md for STATA_LIBS.
+The project-specific rq3_within.ado is included under scripts/stata.

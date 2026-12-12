@@ -1,0 +1,5 @@
+rq,spec,outcome,institution_fe,status,detail,rc,n_eligible,n_complete,n,singleton_drops,clusters_venue_year,clusters_institution,df,r2_within
+RQ4,baseline_2024,topic_llm_gen,inst,ok,,0,28131,27250,26397,853,60,909,59,.089356355
+RQ4,baseline_2024,task_train_ft,inst,ok,,0,28131,27250,26397,853,60,909,59,.050259285
+RQ4,baseline_2024,task_prompt_agent,inst,ok,,0,28131,27250,26397,853,60,909,59,.13028067
+RQ4,baseline_2024,task_eval_bench,inst,ok,,0,28131,27250,26397,853,60,909,59,.046817001

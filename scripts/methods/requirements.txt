@@ -1,0 +1,7 @@
+# Optional upstream environment. The main replication does not use this file.
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.7.1+cu128
+transformers==5.12.1
+numpy==2.4.6
+tqdm==4.68.3
+openai==1.109.1

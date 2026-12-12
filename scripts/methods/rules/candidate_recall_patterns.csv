@@ -1,0 +1,36 @@
+rule_id,pattern,candidate_labels,recall_tier,case_sensitive,word_boundary,source_id
+RECALL_AMB_000001,\btrained on\s+\d+\s+(GPUs?|TPUs?|A100s?|V100s?|H100s?)\b,L1_INTERNAL,tier_1_high_precision,false,false,SRC_MANUAL
+RECALL_AMB_000002,\brun on\s+\d+\s+(GPUs?|TPUs?|CPUs?)\b,L1_INTERNAL,tier_1_high_precision,false,false,SRC_MANUAL
+RECALL_AMB_000003,\busing\s+\d+\s+(GPUs?|TPUs?|A100s?|V100s?|H100s?)\b,L1_INTERNAL,tier_1_high_precision,false,false,SRC_MANUAL
+RECALL_AMB_000004,\b(on|using|with)\s+(an?\s+)?(NVIDIA\s+)?(A100|V100|H100|T4|A10G|RTX\s?3090|RTX\s?4090)\b,L1_INTERNAL,tier_1_high_precision,false,false,SRC_MANUAL
+RECALL_AMB_000005,\bGPU cluster\b,L1_INTERNAL,tier_1_high_precision,false,true,SRC_MANUAL
+RECALL_AMB_000006,\bcompute cluster\b,L6_AMBIGUOUS_COMPUTE,tier_1_high_precision,false,true,SRC_MANUAL
+RECALL_AMB_000007,\bhigh[- ]performance computing\b,L6_AMBIGUOUS_COMPUTE,tier_1_high_precision,false,true,SRC_MANUAL
+RECALL_AMB_000008,\bexperiments? (were )?(run|conducted|performed) on\b,L6_AMBIGUOUS_COMPUTE,tier_1_high_precision,false,false,SRC_MANUAL
+RECALL_AMB_000009,\btraining (was )?(performed|conducted|run) on\b,L6_AMBIGUOUS_COMPUTE,tier_1_high_precision,false,false,SRC_MANUAL
+RECALL_AMB_000010,\binference (was )?(performed|run|conducted) on\b,L6_AMBIGUOUS_COMPUTE,tier_1_high_precision,false,false,SRC_MANUAL
+RECALL_AMB_000011,\bGPU hours?\b,L1_INTERNAL,tier_1_high_precision,false,true,SRC_MANUAL
+RECALL_AMB_000012,\bTPU hours?\b,L1_INTERNAL,tier_1_high_precision,false,true,SRC_MANUAL
+RECALL_AMB_000013,\bnode hours?\b,L6_AMBIGUOUS_COMPUTE,tier_1_high_precision,false,true,SRC_MANUAL
+RECALL_AMB_000014,\bwall[- ]clock time on\b,L6_AMBIGUOUS_COMPUTE,tier_1_high_precision,false,false,SRC_MANUAL
+RECALL_AMB_000015,\bwe\s+(train|trained|fine[- ]?tune|fine[- ]?tuned|pre[- ]?train|pre[- ]?trained)\b,L6_AMBIGUOUS_COMPUTE,tier_1_high_precision,false,false,SRC_MANUAL
+RECALL_AMB_000016,\b(our|the)\s+(model|network|system|method|framework|architecture)\s+(is|was|has been|had been)?\s*(trained|fine[- ]?tuned|pre[- ]?trained)\b,L6_AMBIGUOUS_COMPUTE,tier_1_high_precision,false,false,SRC_MANUAL
+RECALL_AMB_000017,\b(training|fine[- ]?tuning|pre[- ]?training)\s+(was|is)\s+(performed|conducted|carried out|done)\b,L6_AMBIGUOUS_COMPUTE,tier_1_high_precision,false,false,SRC_MANUAL
+RECALL_AMB_000018,\b(after|during|before)\s+(training|fine[- ]?tuning|pre[- ]?training)\b,L6_AMBIGUOUS_COMPUTE,tier_1_high_precision,false,false,SRC_MANUAL
+RECALL_AMB_000019,\btrained\s+from\s+scratch\b,L6_AMBIGUOUS_COMPUTE,tier_1_high_precision,false,false,SRC_MANUAL
+RECALL_AMB_000020,\bfine[- ]?tuned\s+(on|for|with)\b,L6_AMBIGUOUS_COMPUTE,tier_1_high_precision,false,false,SRC_MANUAL
+RECALL_AMB_000021,\bpre[- ]?trained\s+(from\s+scratch|for\s+\d+|on\s+(?:the\s+)?(?:dataset|corpus|data))\b,L6_AMBIGUOUS_COMPUTE,tier_1_high_precision,false,false,SRC_MANUAL
+RECALL_AMB_000022,\b(inference|prediction|evaluation|experiments?)\s+(was|were|is|are)\s+(performed|conducted|run|carried out)\b,L6_AMBIGUOUS_COMPUTE,tier_1_high_precision,false,false,SRC_MANUAL
+RECALL_WEAK_000023,\bwe\s+(train|trained|fine[- ]?tune|fine[- ]?tuned|pre[- ]?train|pre[- ]?trained)\b,L6_AMBIGUOUS_COMPUTE,tier_3_weak_context,false,false,SRC_GENERATED_RECALL
+RECALL_WEAK_000024,\b(our|the)\s+(model|network|system|method|framework|architecture)\s+(is|was|has been|had been)?\s*(trained|fine[- ]?tuned|pre[- ]?trained)\b,L6_AMBIGUOUS_COMPUTE,tier_3_weak_context,false,false,SRC_GENERATED_RECALL
+RECALL_WEAK_000025,\b(training|fine[- ]?tuning|pre[- ]?training)\s+(was|is)\s+(performed|conducted|carried out|done)\b,L6_AMBIGUOUS_COMPUTE,tier_3_weak_context,false,false,SRC_GENERATED_RECALL
+RECALL_WEAK_000026,\btrained\s+from\s+scratch\b,L6_AMBIGUOUS_COMPUTE,tier_3_weak_context,false,false,SRC_GENERATED_RECALL
+RECALL_WEAK_000027,\bfine[- ]?tuned\s+(on|for|with)\b,L6_AMBIGUOUS_COMPUTE,tier_3_weak_context,false,false,SRC_GENERATED_RECALL
+RECALL_WEAK_000028,\bpre[- ]?trained\s+(from\s+scratch|for\s+\d+|on\s+(?:the\s+)?(?:dataset|corpus|data))\b,L6_AMBIGUOUS_COMPUTE,tier_3_weak_context,false,false,SRC_GENERATED_RECALL
+RECALL_WEAK_000029,\b(inference|prediction|evaluation|experiments?)\s+(was|were|is|are)\s+(performed|conducted|run|carried out)\b,L6_AMBIGUOUS_COMPUTE,tier_3_weak_context,false,false,SRC_GENERATED_RECALL
+RECALL_WEAK_000030,\b(training|fine[- ]?tuning|pre[- ]?training|inference|evaluation|experiments?)\b,L6_AMBIGUOUS_COMPUTE,tier_3_weak_context,false,false,SRC_GENERATED_RECALL
+RECALL_WEAK_000031,\b(compute|computing|runtime|run time|memory|server|node|cluster|accelerator|GPU|GPUs|TPU|TPUs|CPU|CPUs)\b,L6_AMBIGUOUS_COMPUTE,tier_3_weak_context,false,false,SRC_GENERATED_RECALL
+RECALL_WEAK_000032,\b(batch size|epochs?|wall[- ]clock|GPU hours?|TPU hours?|node hours?)\b,L6_AMBIGUOUS_COMPUTE,tier_3_weak_context,false,false,SRC_GENERATED_RECALL
+RECALL_L5_CONTEXT_000033,"\b(pre[- ]?trained|pretrained|publicly released|off[- ]the[- ]shelf)\s+(?:\w+\s+){0,4}(models?|weights?|checkpoints?|backbones?|encoders?|detectors?|feature extractors?)\b",L5_OPEN_MODEL,tier_2_broad_recall,false,false,SRC_MANUAL
+RECALL_L5_CONTEXT_000034,"\b(initiali[sz]e[ds]?|loaded|adopt(?:ed)?|employ(?:ed)?|use[sd]?|using)\s+(?:\w+\s+){0,6}(?:pre[- ]?trained|pretrained|publicly released)\b",L5_OPEN_MODEL,tier_2_broad_recall,false,false,SRC_MANUAL
+RECALL_L5_CONTEXT_000035,"\b(?:backbone|encoder|decoder|detector|feature extractor|embedding model)s?\s+(?:\w+\s+){0,5}(?:pre[- ]?trained|loaded|checkpoint|weights|initialized\s+(?:from|with)\s+pre[- ]?trained)\b",L5_OPEN_MODEL,tier_2_broad_recall,false,false,SRC_MANUAL
